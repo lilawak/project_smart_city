@@ -1,0 +1,7 @@
+# On the VM install torch (CPU) FIRST, see README_part2.txt, then:
+ultralytics
+psutil
+ssh -i C:\Users\YASSINE.DESKTOP-6I3STBG\Desktop\yassine.pem student@9.160.33.52
+source ~/venv/bin/activate
+old -> python server.py --port 5000 --save-frames
+new -> python server.py

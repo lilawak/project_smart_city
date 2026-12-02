@@ -1,4 +1,0 @@
-opencv-python
-yt-dlp
-pandas
-matplotlib

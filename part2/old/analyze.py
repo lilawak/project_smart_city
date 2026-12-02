@@ -34,7 +34,6 @@ def main():
     p.add_argument("--price-per-hour", type=float, help="VM price per hour")
     p.add_argument("--out", default="part2_performance.png")
     args = p.parse_args()
-
     c = pd.read_csv(args.client, parse_dates=["timestamp"])
     s = pd.read_csv(args.server, parse_dates=["timestamp"])
     m = pd.read_csv(args.metrics, parse_dates=["timestamp"])

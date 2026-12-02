@@ -51,6 +51,9 @@ def make_grabber(url):
     state = {"url": resolve_url(url), "fails": 0}
 
     def grab():
+        if state["url"].lower().endswith((".png", ".jpg", ".jpeg", ".bmp")):
+            frame = cv2.imread(state["url"])  # plain image file: no video decoder needed
+            return frame
         # Re-open each time so we get the CURRENT frame, not a stale buffered one
         cap = cv2.VideoCapture(state["url"])
         try:

@@ -1,3 +1,0 @@
-# On the VM install torch (CPU) FIRST, see README_part2.txt, then:
-ultralytics
-psutil
