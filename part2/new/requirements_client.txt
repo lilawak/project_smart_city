@@ -2,10 +2,3 @@ opencv-python
 yt-dlp
 pandas
 matplotlib
-cd part2
-pip install -r requirements_client.txt
-old ->python client.py --host 9.160.33.52 --url ../material/image.png --max-frames 1
-old ->python client.py --host 9.160.33.52 --url "https://www.youtube.com/watch?v=3nyPER2kzqk" --interval 5 --duration 2
-new -> python client.py --url "https://www.youtube.com/watch?v=3nyPER2kzqk" --interval 5 --duration 2
-
-scp -i "C:\Users\YASSINE.DESKTOP-6I3STBG\Desktop\yassine.pem" server.py config.py student@9.160.33.52

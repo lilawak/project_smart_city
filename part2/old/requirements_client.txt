@@ -2,12 +2,5 @@ opencv-python
 yt-dlp
 pandas
 matplotlib
-cd part2
-pip install -r requirements_client.txt
-old ->python client.py --host 9.160.33.52 --url ../material/image.png --max-frames 1
-old ->python client.py --host 9.160.33.52 --url "https://www.youtube.com/watch?v=3nyPER2kzqk" --interval 5 --duration 2 --out run_pc1.
-cd "C:\Users\YASSINE.DESKTOP-6I3STBG\Documents\mst ilcs\1\cloud\project system\part2"
-scp -r -i C:\Users\YASSINE.DESKTOP-6I3STBG\Desktop\yassine.pem student@9.160.33.52:~/run_vm1 .
-python analyze.py --client run_pc1/client_log.csv --server run_vm1/requests.csv --metrics run_vm1/metrics.csv --price-per-hour 0.10 --out part2_performance.png
-new -> python client.py --url "https://www.youtube.com/watch?v=3nyPER2kzqk" --interval 5 --duration 2
+
 
