@@ -1,0 +1,3 @@
+# Sur la VM, installer torch (CPU) en premier
+ultralytics
+psutil
